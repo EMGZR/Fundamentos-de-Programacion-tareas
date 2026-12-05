@@ -1,0 +1,241 @@
+id_venta,fecha,producto,categoria,canal,zona,cantidad,precio_unitario,descuento_pct,importe_total,mes,ticket_alto
+V-1006,2026-01-01,Laptop Pro 15,Cómputo,Cotización Web,Arequipa,8,3072.54,5.0,23351.3,2026-01,Alto
+V-1175,2026-01-01,Switch Gigabit 24 Puertos,Redes,Convenio Marco,Arequipa,10,665.8,10.0,5992.2,2026-01,Estándar
+V-1034,2026-01-03,Resma Papel Bond A4,Suministros,Convenio Marco,Puno,6,19.01,5.0,108.36,2026-01,Estándar
+V-1090,2026-01-03,Switch Gigabit 24 Puertos,Redes,Presencial,Lima,5,709.7,0.0,3548.5,2026-01,Estándar
+V-1020,2026-01-03,Impresora Multifuncional,Cómputo,Cotización Web,Lima,9,1457.17,0.0,13114.53,2026-01,Alto
+V-1235,2026-01-06,Switch Gigabit 24 Puertos,Redes,Presencial,Cusco,11,657.63,0.0,7233.93,2026-01,Alto
+V-1169,2026-01-06,Laptop Pro 15,Cómputo,Cotización Web,Cusco,15,3334.33,0.0,50014.95,2026-01,Alto
+V-1170,2026-01-10,Ups 1200Va,Energía,Cotización Web,Puno,2,524.56,5.0,996.66,2026-01,Estándar
+V-1148,2026-01-11,Estabilizador Solido,Energía,Convenio Marco,Lima,9,93.49,0.0,841.41,2026-01,Estándar
+V-1075,2026-01-17,Resma Papel Bond A4,Suministros,Cotización Web,Arequipa,8,18.38,0.0,147.04,2026-01,Estándar
+V-1185,2026-01-17,Estabilizador Solido,Energía,Presencial,Puno,15,95.79,5.0,1365.01,2026-01,Estándar
+V-1201,2026-01-17,Ups 1200Va,Energía,Cotización Web,Arequipa,12,514.6,0.0,6175.2,2026-01,Estándar
+V-1220,2026-01-19,Laptop Pro 15,Cómputo,Cotización Web,Arequipa,8,3233.41,5.0,24573.92,2026-01,Alto
+V-1081,2026-01-19,Cable Utp Cat6 (305M),Redes,Presencial,Arequipa,1,426.83,5.0,405.49,2026-01,Estándar
+V-1008,2026-01-20,Cable Utp Cat6 (305M),Redes,Convenio Marco,Arequipa,10,410.22,0.0,4102.2,2026-01,Estándar
+V-1042,2026-01-22,Laptop Pro 15,Cómputo,Cotización Web,Cusco,4,3320.21,0.0,13280.84,2026-01,Alto
+V-1174,2026-01-24,Switch Gigabit 24 Puertos,Redes,Cotización Web,Arequipa,4,691.58,5.0,2628.0,2026-01,Estándar
+V-1181,2026-01-25,Estabilizador Solido,Energía,Convenio Marco,Puno,4,91.06,10.0,327.82,2026-01,Estándar
+V-1184,2026-01-25,Tóner Negro Alta Capacidad,Suministros,Presencial,Arequipa,9,269.18,15.0,2059.23,2026-01,Estándar
+V-1146,2026-01-27,Switch Gigabit 24 Puertos,Redes,Cotización Web,Cusco,2,716.07,5.0,1360.53,2026-01,Estándar
+V-1019,2026-01-27,Tóner Negro Alta Capacidad,Suministros,Cotización Web,Arequipa,7,284.56,10.0,1792.73,2026-01,Estándar
+V-1089,2026-01-28,Impresora Multifuncional,Cómputo,Cotización Web,Cusco,2,1512.65,0.0,3025.3,2026-01,Estándar
+V-1085,2026-01-28,Tóner Negro Alta Capacidad,Suministros,Cotización Web,Cusco,9,281.98,15.0,2157.15,2026-01,Estándar
+V-1228,2026-01-28,Resma Papel Bond A4,Suministros,Cotización Web,Lima,7,19.03,5.0,126.55,2026-01,Estándar
+V-1194,2026-01-30,Ups 1200Va,Energía,Convenio Marco,Arequipa,13,524.1,0.0,6813.3,2026-01,Alto
+V-1128,2026-01-30,Impresora Multifuncional,Cómputo,Convenio Marco,Arequipa,1,1512.91,10.0,1361.62,2026-01,Estándar
+V-1215,2026-01-31,Ups 1200Va,Energía,Convenio Marco,Lima,10,514.03,10.0,4626.27,2026-01,Estándar
+V-1171,2026-02-02,Switch Gigabit 24 Puertos,Redes,Cotización Web,Lima,7,715.12,5.0,4755.55,2026-02,Estándar
+V-1110,2026-02-02,Laptop Pro 15,Cómputo,Presencial,Lima,12,3163.09,0.0,37957.08,2026-02,Alto
+V-1123,2026-02-04,Tóner Negro Alta Capacidad,Suministros,Convenio Marco,Puno,14,278.38,0.0,3897.32,2026-02,Estándar
+V-1058,2026-02-05,Cable Utp Cat6 (305M),Redes,Convenio Marco,Arequipa,15,420.75,10.0,5680.12,2026-02,Estándar
+V-1030,2026-02-05,Cable Utp Cat6 (305M),Redes,Convenio Marco,Cusco,7,423.15,0.0,2962.05,2026-02,Estándar
+V-1118,2026-02-06,Laptop Pro 15,Cómputo,Presencial,Arequipa,11,3281.13,15.0,30678.57,2026-02,Alto
+V-1119,2026-02-07,Ups 1200Va,Energía,Presencial,Lima,9,521.45,10.0,4223.74,2026-02,Estándar
+V-1120,2026-02-08,Ups 1200Va,Energía,Convenio Marco,Arequipa,7,527.71,5.0,3509.27,2026-02,Estándar
+V-1179,2026-02-09,Estabilizador Solido,Energía,Cotización Web,Puno,13,95.21,15.0,1052.07,2026-02,Estándar
+V-1133,2026-02-12,Laptop Pro 15,Cómputo,Presencial,Arequipa,7,3316.0,15.0,19730.2,2026-02,Alto
+V-1151,2026-02-13,Switch Gigabit 24 Puertos,Redes,Cotización Web,Puno,12,712.27,5.0,8119.88,2026-02,Alto
+V-1044,2026-02-16,Tóner Negro Alta Capacidad,Suministros,Presencial,Lima,2,282.56,5.0,536.86,2026-02,Estándar
+V-1028,2026-02-18,Laptop Pro 15,Cómputo,Cotización Web,Lima,7,3096.81,5.0,20593.79,2026-02,Alto
+V-1210,2026-02-21,Tóner Negro Alta Capacidad,Suministros,Convenio Marco,Arequipa,12,290.69,5.0,3313.87,2026-02,Estándar
+V-1172,2026-02-21,Estabilizador Solido,Energía,Convenio Marco,Puno,2,99.7,15.0,169.49,2026-02,Estándar
+V-1065,2026-02-23,Ups 1200Va,Energía,Convenio Marco,Cusco,4,524.44,5.0,1992.87,2026-02,Estándar
+V-1074,2026-02-27,Switch Gigabit 24 Puertos,Redes,Cotización Web,Puno,13,657.58,10.0,7693.69,2026-02,Alto
+V-1014,2026-02-28,Cable Utp Cat6 (305M),Redes,Cotización Web,Arequipa,11,407.73,5.0,4260.78,2026-02,Estándar
+V-1144,2026-03-02,Impresora Multifuncional,Cómputo,Presencial,Lima,10,1480.98,10.0,13328.82,2026-03,Alto
+V-1132,2026-03-05,Tóner Negro Alta Capacidad,Suministros,Cotización Web,Cusco,14,283.3,0.0,3966.2,2026-03,Estándar
+V-1227,2026-03-09,Impresora Multifuncional,Cómputo,Presencial,Puno,7,1400.16,10.0,8821.01,2026-03,Alto
+V-1164,2026-03-10,Laptop Pro 15,Cómputo,Convenio Marco,Lima,5,3308.81,10.0,14889.64,2026-03,Alto
+V-1138,2026-03-10,Cable Utp Cat6 (305M),Redes,Cotización Web,Arequipa,13,659.225,5.0,8141.43,2026-03,Alto
+V-1135,2026-03-11,Tóner Negro Alta Capacidad,Suministros,Convenio Marco,Cusco,15,270.55,0.0,4058.25,2026-03,Estándar
+V-1071,2026-03-12,Estabilizador Solido,Energía,Presencial,Cusco,15,93.8,5.0,1336.65,2026-03,Estándar
+V-1007,2026-03-14,Tóner Negro Alta Capacidad,Suministros,Cotización Web,Arequipa,15,269.18,0.0,4037.7,2026-03,Estándar
+V-1149,2026-03-18,Estabilizador Solido,Energía,Cotización Web,Cusco,7,90.85,0.0,635.95,2026-03,Estándar
+V-1087,2026-03-19,Cable Utp Cat6 (305M),Redes,Convenio Marco,Cusco,5,412.91,15.0,1754.87,2026-03,Estándar
+V-1040,2026-03-19,Ups 1200Va,Energía,Cotización Web,Arequipa,1,510.3,15.0,433.76,2026-03,Estándar
+V-1139,2026-03-21,Tóner Negro Alta Capacidad,Suministros,Presencial,Lima,14,282.76,0.0,3958.64,2026-03,Estándar
+V-1167,2026-03-25,Laptop Pro 15,Cómputo,Convenio Marco,Lima,5,3167.84,0.0,15839.2,2026-03,Alto
+V-1072,2026-03-26,Ups 1200Va,Energía,Convenio Marco,Puno,15,509.28,15.0,6493.32,2026-03,Estándar
+V-1050,2026-03-26,Estabilizador Solido,Energía,Presencial,Cusco,13,91.32,5.0,1127.8,2026-03,Estándar
+V-1012,2026-03-28,Cable Utp Cat6 (305M),Redes,Cotización Web,Cusco,3,431.82,0.0,1295.46,2026-03,Estándar
+V-1212,2026-03-31,Tóner Negro Alta Capacidad,Suministros,Convenio Marco,Arequipa,5,282.15,0.0,1410.75,2026-03,Estándar
+V-1010,2026-03-31,Ups 1200Va,Energía,Cotización Web,Cusco,3,524.78,0.0,1574.34,2026-03,Estándar
+V-1136,2026-03-31,Cable Utp Cat6 (305M),Redes,Convenio Marco,Arequipa,4,415.06,10.0,1494.22,2026-03,Estándar
+V-1234,2026-04-01,Estabilizador Solido,Energía,Convenio Marco,Arequipa,10,96.37,0.0,963.7,2026-04,Estándar
+V-1094,2026-04-02,Cable Utp Cat6 (305M),Redes,Presencial,Puno,1,439.46,10.0,395.51,2026-04,Estándar
+V-1158,2026-04-03,Laptop Pro 15,Cómputo,Presencial,Arequipa,3,3166.17,5.0,9023.58,2026-04,Alto
+V-1027,2026-04-05,Ups 1200Va,Energía,Cotización Web,Puno,1,498.3,0.0,498.3,2026-04,Estándar
+V-1124,2026-04-05,Cable Utp Cat6 (305M),Redes,Cotización Web,Arequipa,2,434.92,10.0,782.86,2026-04,Estándar
+V-1086,2026-04-06,Laptop Pro 15,Cómputo,Convenio Marco,Puno,2,3236.24,5.0,6148.86,2026-04,Estándar
+V-1116,2026-04-08,Ups 1200Va,Energía,Presencial,Lima,7,534.38,15.0,3179.56,2026-04,Estándar
+V-1033,2026-04-09,Resma Papel Bond A4,Suministros,Convenio Marco,Arequipa,6,18.83,5.0,107.33,2026-04,Estándar
+V-1155,2026-04-11,Estabilizador Solido,Energía,Convenio Marco,Cusco,8,99.66,0.0,797.28,2026-04,Estándar
+V-1016,2026-04-11,Ups 1200Va,Energía,Convenio Marco,Puno,14,493.06,15.0,5867.41,2026-04,Estándar
+V-1078,2026-04-14,Laptop Pro 15,Cómputo,Convenio Marco,Cusco,14,3244.33,0.0,45420.62,2026-04,Alto
+V-1197,2026-04-15,Impresora Multifuncional,Cómputo,Presencial,Puno,15,1499.02,0.0,22485.3,2026-04,Alto
+V-1001,2026-04-15,Impresora Multifuncional,Cómputo,Cotización Web,Lima,5,1394.59,15.0,5927.01,2026-04,Estándar
+V-1060,2026-04-15,Estabilizador Solido,Energía,Cotización Web,Lima,7,98.63,0.0,690.41,2026-04,Estándar
+V-1101,2026-04-19,Switch Gigabit 24 Puertos,Redes,Presencial,Puno,14,712.55,15.0,8479.34,2026-04,Alto
+V-1048,2026-04-19,Resma Papel Bond A4,Suministros,Cotización Web,Arequipa,5,19.01,5.0,90.3,2026-04,Estándar
+V-1045,2026-04-21,Cable Utp Cat6 (305M),Redes,Cotización Web,Puno,2,416.27,15.0,707.66,2026-04,Estándar
+V-1002,2026-04-23,Laptop Pro 15,Cómputo,Cotización Web,Cusco,5,3191.36,15.0,13563.28,2026-04,Alto
+V-1082,2026-04-24,Resma Papel Bond A4,Suministros,Convenio Marco,Puno,11,17.71,10.0,175.33,2026-04,Estándar
+V-1005,2026-04-25,Resma Papel Bond A4,Suministros,Cotización Web,Lima,13,18.85,15.0,208.29,2026-04,Estándar
+V-1225,2026-04-29,Cable Utp Cat6 (305M),Redes,Cotización Web,Cusco,14,440.64,10.0,5552.06,2026-04,Estándar
+V-1182,2026-05-01,Impresora Multifuncional,Cómputo,Convenio Marco,Cusco,7,1505.19,15.0,8955.88,2026-05,Alto
+V-1219,2026-05-03,Tóner Negro Alta Capacidad,Suministros,Cotización Web,Lima,7,286.13,15.0,1702.47,2026-05,Estándar
+V-1159,2026-05-06,Tóner Negro Alta Capacidad,Suministros,Convenio Marco,Cusco,6,268.28,10.0,1448.71,2026-05,Estándar
+V-1211,2026-05-08,Laptop Pro 15,Cómputo,Convenio Marco,Lima,6,3243.21,10.0,17513.33,2026-05,Alto
+V-1193,2026-05-09,Switch Gigabit 24 Puertos,Redes,Presencial,Cusco,12,710.35,0.0,8524.2,2026-05,Alto
+V-1195,2026-05-11,Estabilizador Solido,Energía,Convenio Marco,Arequipa,12,92.01,15.0,938.5,2026-05,Estándar
+V-1176,2026-05-12,Resma Papel Bond A4,Suministros,Convenio Marco,Lima,2,18.82,0.0,37.64,2026-05,Estándar
+V-1198,2026-05-13,Ups 1200Va,Energía,Presencial,Puno,5,484.76,0.0,2423.8,2026-05,Estándar
+V-1103,2026-05-14,Tóner Negro Alta Capacidad,Suministros,Convenio Marco,Arequipa,4,270.98,0.0,1083.92,2026-05,Estándar
+V-1232,2026-05-15,Resma Papel Bond A4,Suministros,Presencial,Lima,5,19.26,0.0,96.3,2026-05,Estándar
+V-1162,2026-05-16,Laptop Pro 15,Cómputo,Convenio Marco,Cusco,1,3234.29,5.0,3072.58,2026-05,Estándar
+V-1091,2026-05-17,Resma Papel Bond A4,Suministros,Cotización Web,Arequipa,7,18.87,0.0,132.09,2026-05,Estándar
+V-1224,2026-05-19,Switch Gigabit 24 Puertos,Redes,Presencial,Arequipa,1,720.56,0.0,720.56,2026-05,Estándar
+V-1122,2026-05-20,Ups 1200Va,Energía,Convenio Marco,Cusco,5,510.47,0.0,2552.35,2026-05,Estándar
+V-1209,2026-05-24,Ups 1200Va,Energía,Convenio Marco,Arequipa,7,499.89,0.0,3499.23,2026-05,Estándar
+V-1070,2026-05-26,Resma Papel Bond A4,Suministros,Presencial,Arequipa,9,19.19,0.0,172.71,2026-05,Estándar
+V-1231,2026-05-28,Laptop Pro 15,Cómputo,Convenio Marco,Lima,9,3138.38,0.0,28245.42,2026-05,Alto
+V-1203,2026-05-31,Impresora Multifuncional,Cómputo,Convenio Marco,Cusco,15,1435.48,0.0,21532.2,2026-05,Alto
+V-1154,2026-06-01,Laptop Pro 15,Cómputo,Convenio Marco,Lima,3,3208.24,15.0,8181.01,2026-06,Alto
+V-1217,2026-06-02,Cable Utp Cat6 (305M),Redes,Convenio Marco,Puno,7,427.57,0.0,2992.99,2026-06,Estándar
+V-1108,2026-06-02,Ups 1200Va,Energía,Convenio Marco,Lima,6,492.85,0.0,2957.1,2026-06,Estándar
+V-1237,2026-06-03,Impresora Multifuncional,Cómputo,Convenio Marco,Arequipa,4,1397.9,0.0,5591.6,2026-06,Estándar
+V-1059,2026-06-08,Tóner Negro Alta Capacidad,Suministros,Cotización Web,Puno,5,291.0,10.0,1309.5,2026-06,Estándar
+V-1035,2026-06-11,Tóner Negro Alta Capacidad,Suministros,Cotización Web,Cusco,15,269.87,0.0,4048.05,2026-06,Estándar
+V-1127,2026-06-11,Laptop Pro 15,Cómputo,Convenio Marco,Lima,7,3352.51,10.0,21120.81,2026-06,Alto
+V-1126,2026-06-12,Tóner Negro Alta Capacidad,Suministros,Convenio Marco,Puno,9,272.58,0.0,2453.22,2026-06,Estándar
+V-1052,2026-06-14,Impresora Multifuncional,Cómputo,Presencial,Arequipa,14,1454.84,0.0,20367.76,2026-06,Alto
+V-1233,2026-06-15,Laptop Pro 15,Cómputo,Cotización Web,Arequipa,11,3274.56,5.0,34219.15,2026-06,Alto
+V-1113,2026-06-15,Switch Gigabit 24 Puertos,Redes,Convenio Marco,Lima,15,696.31,10.0,9400.18,2026-06,Alto
+V-1102,2026-06-16,Laptop Pro 15,Cómputo,Convenio Marco,Cusco,14,3122.83,15.0,37161.68,2026-06,Alto
+V-1125,2026-06-17,Resma Papel Bond A4,Suministros,Presencial,Puno,4,18.53,15.0,63.0,2026-06,Estándar
+V-1222,2026-06-17,Switch Gigabit 24 Puertos,Redes,Convenio Marco,Cusco,10,700.49,10.0,6304.41,2026-06,Estándar
+V-1191,2026-06-19,Cable Utp Cat6 (305M),Redes,Cotización Web,Arequipa,1,401.57,0.0,401.57,2026-06,Estándar
+V-1152,2026-06-23,Tóner Negro Alta Capacidad,Suministros,Convenio Marco,Cusco,7,278.73,5.0,1853.55,2026-06,Estándar
+V-1137,2026-06-27,Cable Utp Cat6 (305M),Redes,Cotización Web,Lima,1,430.8,10.0,387.72,2026-06,Estándar
+V-1216,2026-06-28,Tóner Negro Alta Capacidad,Suministros,Presencial,Arequipa,1,287.45,0.0,287.45,2026-06,Estándar
+V-1024,2026-06-28,Tóner Negro Alta Capacidad,Suministros,Presencial,Arequipa,7,287.57,10.0,1811.69,2026-06,Estándar
+V-1076,2026-06-28,Resma Papel Bond A4,Suministros,Cotización Web,Lima,7,19.3,0.0,135.1,2026-06,Estándar
+V-1161,2026-06-30,Tóner Negro Alta Capacidad,Suministros,Cotización Web,Puno,9,269.18,5.0,2301.49,2026-06,Estándar
+V-1188,2026-07-01,Switch Gigabit 24 Puertos,Redes,Cotización Web,Puno,7,722.23,10.0,4550.05,2026-07,Estándar
+V-1056,2026-07-03,Tóner Negro Alta Capacidad,Suministros,Presencial,Cusco,1,280.72,0.0,280.72,2026-07,Estándar
+V-1068,2026-07-05,Impresora Multifuncional,Cómputo,Cotización Web,Cusco,6,1452.29,0.0,8713.74,2026-07,Alto
+V-1080,2026-07-06,Resma Papel Bond A4,Suministros,Cotización Web,Puno,14,18.04,0.0,252.56,2026-07,Estándar
+V-1187,2026-07-08,Ups 1200Va,Energía,Convenio Marco,Lima,5,522.17,5.0,2480.31,2026-07,Estándar
+V-1226,2026-07-09,Ups 1200Va,Energía,Cotización Web,Lima,11,524.82,0.0,5773.02,2026-07,Estándar
+V-1053,2026-07-09,Impresora Multifuncional,Cómputo,Convenio Marco,Arequipa,5,1434.32,0.0,7171.6,2026-07,Alto
+V-1186,2026-07-13,Impresora Multifuncional,Cómputo,Cotización Web,Cusco,4,1465.29,10.0,5275.04,2026-07,Estándar
+V-1115,2026-07-15,Resma Papel Bond A4,Suministros,Convenio Marco,Lima,14,269.18,0.0,3768.52,2026-07,Estándar
+V-1009,2026-07-15,Tóner Negro Alta Capacidad,Suministros,Convenio Marco,Lima,5,272.68,0.0,1363.4,2026-07,Estándar
+V-1156,2026-07-16,Tóner Negro Alta Capacidad,Suministros,Convenio Marco,Arequipa,10,292.0,0.0,2920.0,2026-07,Estándar
+V-1096,2026-07-18,Impresora Multifuncional,Cómputo,Presencial,Puno,9,1483.56,15.0,11349.23,2026-07,Alto
+V-1140,2026-07-23,Resma Papel Bond A4,Suministros,Convenio Marco,Arequipa,3,17.75,15.0,45.26,2026-07,Estándar
+V-1163,2026-07-23,Cable Utp Cat6 (305M),Redes,Cotización Web,Arequipa,2,431.61,5.0,820.06,2026-07,Estándar
+V-1130,2026-07-31,Resma Papel Bond A4,Suministros,Presencial,Puno,9,18.56,0.0,167.04,2026-07,Estándar
+V-1129,2026-07-31,Estabilizador Solido,Energía,Cotización Web,Arequipa,15,95.83,10.0,1293.71,2026-07,Estándar
+V-1029,2026-08-01,Switch Gigabit 24 Puertos,Redes,Convenio Marco,Arequipa,8,692.24,0.0,5537.92,2026-08,Estándar
+V-1178,2026-08-01,Switch Gigabit 24 Puertos,Redes,Cotización Web,Cusco,3,698.55,0.0,2095.65,2026-08,Estándar
+V-1021,2026-08-03,Estabilizador Solido,Energía,Cotización Web,Puno,9,94.99,5.0,812.16,2026-08,Estándar
+V-1032,2026-08-04,Cable Utp Cat6 (305M),Redes,Cotización Web,Lima,13,422.92,15.0,4673.27,2026-08,Estándar
+V-1041,2026-08-04,Switch Gigabit 24 Puertos,Redes,Convenio Marco,Lima,12,669.34,0.0,8032.08,2026-08,Alto
+V-1205,2026-08-05,Switch Gigabit 24 Puertos,Redes,Convenio Marco,Lima,1,697.56,15.0,592.93,2026-08,Estándar
+V-1230,2026-08-06,Tóner Negro Alta Capacidad,Suministros,Cotización Web,Puno,3,269.18,10.0,726.79,2026-08,Estándar
+V-1066,2026-08-06,Switch Gigabit 24 Puertos,Redes,Cotización Web,Arequipa,12,660.82,10.0,7136.86,2026-08,Alto
+V-1023,2026-08-06,Estabilizador Solido,Energía,Convenio Marco,Lima,12,99.68,10.0,1076.54,2026-08,Estándar
+V-1067,2026-08-09,Switch Gigabit 24 Puertos,Redes,Cotización Web,Arequipa,1,675.71,0.0,675.71,2026-08,Estándar
+V-1095,2026-08-09,Impresora Multifuncional,Cómputo,Cotización Web,Cusco,7,1425.48,0.0,9978.36,2026-08,Alto
+V-1200,2026-08-09,Cable Utp Cat6 (305M),Redes,Presencial,Lima,5,429.6,0.0,2148.0,2026-08,Estándar
+V-1088,2026-08-11,Resma Papel Bond A4,Suministros,Cotización Web,Lima,1,19.2,15.0,16.32,2026-08,Estándar
+V-1168,2026-08-14,Tóner Negro Alta Capacidad,Suministros,Presencial,Puno,15,276.7,5.0,3942.98,2026-08,Estándar
+V-1202,2026-08-16,Resma Papel Bond A4,Suministros,Presencial,Arequipa,9,19.22,10.0,155.68,2026-08,Estándar
+V-1099,2026-08-17,Switch Gigabit 24 Puertos,Redes,Presencial,Arequipa,7,655.8,0.0,4590.6,2026-08,Estándar
+V-1026,2026-08-22,Switch Gigabit 24 Puertos,Redes,Cotización Web,Lima,5,673.63,5.0,3199.74,2026-08,Estándar
+V-1046,2026-08-22,Ups 1200Va,Energía,Convenio Marco,Cusco,14,99.68,0.0,1395.52,2026-08,Estándar
+V-1112,2026-08-22,Ups 1200Va,Energía,Cotización Web,Lima,2,495.48,15.0,842.32,2026-08,Estándar
+V-1003,2026-08-22,Cable Utp Cat6 (305M),Redes,Cotización Web,Puno,15,430.29,15.0,5486.2,2026-08,Estándar
+V-1004,2026-08-25,Tóner Negro Alta Capacidad,Suministros,Convenio Marco,Puno,1,284.2,0.0,284.2,2026-08,Estándar
+V-1051,2026-08-25,Tóner Negro Alta Capacidad,Suministros,Cotización Web,Arequipa,8,286.79,5.0,2179.6,2026-08,Estándar
+V-1131,2026-08-25,Estabilizador Solido,Energía,Cotización Web,Cusco,3,96.7,5.0,275.6,2026-08,Estándar
+V-1150,2026-08-26,Estabilizador Solido,Energía,Cotización Web,Puno,2,99.03,5.0,188.16,2026-08,Estándar
+V-1061,2026-08-26,Impresora Multifuncional,Cómputo,Convenio Marco,Puno,11,1435.74,5.0,15003.48,2026-08,Alto
+V-1142,2026-08-27,Switch Gigabit 24 Puertos,Redes,Presencial,Cusco,11,675.11,10.0,6683.59,2026-08,Alto
+V-1017,2026-08-28,Cable Utp Cat6 (305M),Redes,Presencial,Puno,5,429.19,5.0,2038.65,2026-08,Estándar
+V-1165,2026-08-30,Resma Papel Bond A4,Suministros,Presencial,Arequipa,9,18.89,15.0,144.51,2026-08,Estándar
+V-1208,2026-09-01,Impresora Multifuncional,Cómputo,Cotización Web,Arequipa,10,1383.33,15.0,11758.3,2026-09,Alto
+V-1117,2026-09-01,Laptop Pro 15,Cómputo,Convenio Marco,Cusco,15,3318.99,0.0,49784.85,2026-09,Alto
+V-1000,2026-09-05,Ups 1200Va,Energía,Cotización Web,Puno,7,99.68,10.0,627.98,2026-09,Estándar
+V-1221,2026-09-07,Cable Utp Cat6 (305M),Redes,Convenio Marco,Puno,13,432.43,15.0,4778.35,2026-09,Estándar
+V-1180,2026-09-07,Tóner Negro Alta Capacidad,Suministros,Convenio Marco,Puno,15,270.5,10.0,3651.75,2026-09,Estándar
+V-1160,2026-09-08,Estabilizador Solido,Energía,Convenio Marco,Lima,6,94.95,0.0,569.7,2026-09,Estándar
+V-1192,2026-09-09,Laptop Pro 15,Cómputo,Convenio Marco,Arequipa,6,3110.33,5.0,17728.88,2026-09,Alto
+V-1093,2026-09-10,Switch Gigabit 24 Puertos,Redes,Convenio Marco,Lima,3,670.65,0.0,2011.95,2026-09,Estándar
+V-1092,2026-09-10,Resma Papel Bond A4,Suministros,Presencial,Puno,10,269.18,15.0,2288.03,2026-09,Estándar
+V-1206,2026-09-10,Impresora Multifuncional,Cómputo,Presencial,Cusco,12,1386.77,5.0,15809.18,2026-09,Alto
+V-1077,2026-09-10,Estabilizador Solido,Energía,Presencial,Lima,3,93.76,5.0,267.22,2026-09,Estándar
+V-1011,2026-09-11,Ups 1200Va,Energía,Presencial,Arequipa,3,512.77,10.0,1384.48,2026-09,Estándar
+V-1121,2026-09-12,Switch Gigabit 24 Puertos,Redes,Presencial,Cusco,2,692.86,15.0,1177.86,2026-09,Estándar
+V-1069,2026-09-17,Tóner Negro Alta Capacidad,Suministros,Cotización Web,Puno,3,269.18,0.0,807.54,2026-09,Estándar
+V-1213,2026-09-17,Switch Gigabit 24 Puertos,Redes,Convenio Marco,Cusco,2,665.75,10.0,1198.35,2026-09,Estándar
+V-1064,2026-09-18,Estabilizador Solido,Energía,Cotización Web,Lima,4,95.27,10.0,342.97,2026-09,Estándar
+V-1100,2026-09-21,Resma Papel Bond A4,Suministros,Presencial,Lima,14,18.82,5.0,250.31,2026-09,Estándar
+V-1107,2026-09-22,Resma Papel Bond A4,Suministros,Presencial,Arequipa,13,18.65,0.0,242.45,2026-09,Estándar
+V-1111,2026-09-24,Cable Utp Cat6 (305M),Redes,Presencial,Arequipa,7,416.38,0.0,2914.66,2026-09,Estándar
+V-1199,2026-09-26,Switch Gigabit 24 Puertos,Redes,Convenio Marco,Puno,12,673.42,10.0,7272.94,2026-09,Alto
+V-1018,2026-09-27,Laptop Pro 15,Cómputo,Cotización Web,Arequipa,3,3128.15,15.0,7976.78,2026-09,Alto
+V-1177,2026-09-28,Switch Gigabit 24 Puertos,Redes,Presencial,Lima,4,681.12,0.0,2724.48,2026-09,Estándar
+V-1214,2026-09-28,Switch Gigabit 24 Puertos,Redes,Cotización Web,Arequipa,14,709.39,5.0,9434.89,2026-09,Alto
+V-1143,2026-09-29,Resma Papel Bond A4,Suministros,Presencial,Arequipa,12,19.11,10.0,206.39,2026-09,Estándar
+V-1114,2026-10-02,Estabilizador Solido,Energía,Convenio Marco,Lima,7,97.05,0.0,679.35,2026-10,Estándar
+V-1204,2026-10-03,Ups 1200Va,Energía,Convenio Marco,Cusco,6,487.62,0.0,2925.72,2026-10,Estándar
+V-1079,2026-10-05,Tóner Negro Alta Capacidad,Suministros,Convenio Marco,Lima,5,283.31,0.0,1416.55,2026-10,Estándar
+V-1105,2026-10-07,Resma Papel Bond A4,Suministros,Presencial,Lima,8,17.82,10.0,128.3,2026-10,Estándar
+V-1036,2026-10-07,Impresora Multifuncional,Cómputo,Presencial,Cusco,2,1388.57,5.0,2638.28,2026-10,Estándar
+V-1166,2026-10-08,Laptop Pro 15,Cómputo,Cotización Web,Lima,14,3343.91,0.0,46814.74,2026-10,Alto
+V-1097,2026-10-09,Cable Utp Cat6 (305M),Redes,Convenio Marco,Puno,2,422.94,10.0,761.29,2026-10,Estándar
+V-1057,2026-10-09,Resma Papel Bond A4,Suministros,Presencial,Arequipa,7,19.1,0.0,133.7,2026-10,Estándar
+V-1189,2026-10-11,Cable Utp Cat6 (305M),Redes,Convenio Marco,Arequipa,11,422.23,0.0,4644.53,2026-10,Estándar
+V-1238,2026-10-14,Estabilizador Solido,Energía,Presencial,Lima,10,94.23,5.0,895.18,2026-10,Estándar
+V-1054,2026-10-15,Resma Papel Bond A4,Suministros,Convenio Marco,Puno,2,17.91,0.0,35.82,2026-10,Estándar
+V-1141,2026-10-15,Switch Gigabit 24 Puertos,Redes,Presencial,Arequipa,11,697.51,15.0,6521.72,2026-10,Estándar
+V-1098,2026-10-16,Estabilizador Solido,Energía,Presencial,Arequipa,1,92.44,5.0,87.82,2026-10,Estándar
+V-1083,2026-10-18,Tóner Negro Alta Capacidad,Suministros,Cotización Web,Lima,4,291.38,0.0,1165.52,2026-10,Estándar
+V-1047,2026-10-21,Laptop Pro 15,Cómputo,Presencial,Puno,14,3277.41,15.0,39001.18,2026-10,Alto
+V-1038,2026-10-23,Impresora Multifuncional,Cómputo,Convenio Marco,Cusco,7,1467.7,15.0,8732.81,2026-10,Alto
+V-1055,2026-10-23,Switch Gigabit 24 Puertos,Redes,Presencial,Cusco,8,714.65,5.0,5431.34,2026-10,Estándar
+V-1031,2026-10-24,Ups 1200Va,Energía,Presencial,Cusco,9,485.28,0.0,4367.52,2026-10,Estándar
+V-1218,2026-10-24,Estabilizador Solido,Energía,Presencial,Arequipa,4,92.26,10.0,332.14,2026-10,Estándar
+V-1073,2026-10-25,Switch Gigabit 24 Puertos,Redes,Convenio Marco,Cusco,3,680.31,0.0,2040.93,2026-10,Estándar
+V-1207,2026-10-25,Resma Papel Bond A4,Suministros,Cotización Web,Arequipa,11,269.18,0.0,2960.98,2026-10,Estándar
+V-1109,2026-10-26,Resma Papel Bond A4,Suministros,Presencial,Cusco,4,18.14,5.0,68.93,2026-10,Estándar
+V-1025,2026-10-27,Cable Utp Cat6 (305M),Redes,Presencial,Cusco,4,435.94,15.0,1482.2,2026-10,Estándar
+V-1063,2026-10-31,Ups 1200Va,Energía,Presencial,Lima,14,492.0,5.0,6543.6,2026-10,Alto
+V-1049,2026-11-01,Resma Papel Bond A4,Suministros,Presencial,Lima,6,18.37,0.0,110.22,2026-11,Estándar
+V-1084,2026-11-01,Laptop Pro 15,Cómputo,Convenio Marco,Puno,7,3048.21,0.0,21337.47,2026-11,Alto
+V-1229,2026-11-02,Tóner Negro Alta Capacidad,Suministros,Presencial,Lima,8,291.35,5.0,2214.26,2026-11,Estándar
+V-1134,2026-11-02,Tóner Negro Alta Capacidad,Suministros,Cotización Web,Arequipa,7,278.58,0.0,1950.06,2026-11,Estándar
+V-1106,2026-11-02,Cable Utp Cat6 (305M),Redes,Convenio Marco,Puno,9,430.82,5.0,3683.51,2026-11,Estándar
+V-1190,2026-11-03,Laptop Pro 15,Cómputo,Convenio Marco,Cusco,7,3303.95,10.0,20814.88,2026-11,Alto
+V-1196,2026-11-03,Estabilizador Solido,Energía,Convenio Marco,Puno,13,98.29,10.0,1149.99,2026-11,Estándar
+V-1153,2026-11-04,Impresora Multifuncional,Cómputo,Presencial,Puno,4,1510.54,15.0,5135.84,2026-11,Estándar
+V-1147,2026-11-05,Estabilizador Solido,Energía,Presencial,Lima,15,97.0,5.0,1382.25,2026-11,Estándar
+V-1183,2026-11-06,Impresora Multifuncional,Cómputo,Convenio Marco,Lima,14,1455.39,0.0,20375.46,2026-11,Alto
+V-1039,2026-11-08,Impresora Multifuncional,Cómputo,Cotización Web,Lima,6,1519.03,0.0,9114.18,2026-11,Alto
+V-1043,2026-11-10,Resma Papel Bond A4,Suministros,Convenio Marco,Lima,1,19.42,0.0,19.42,2026-11,Estándar
+V-1062,2026-11-11,Estabilizador Solido,Energía,Convenio Marco,Arequipa,15,99.38,5.0,1416.16,2026-11,Estándar
+V-1223,2026-11-15,Tóner Negro Alta Capacidad,Suministros,Cotización Web,Arequipa,10,277.39,5.0,2635.2,2026-11,Estándar
+V-1015,2026-11-16,Impresora Multifuncional,Cómputo,Cotización Web,Cusco,9,1513.27,10.0,12257.49,2026-11,Alto
+V-1173,2026-11-17,Resma Papel Bond A4,Suministros,Presencial,Lima,13,18.91,0.0,245.83,2026-11,Estándar
+V-1104,2026-11-18,Tóner Negro Alta Capacidad,Suministros,Presencial,Cusco,13,292.79,0.0,3806.27,2026-11,Estándar
+V-1145,2026-11-19,Ups 1200Va,Energía,Cotización Web,Arequipa,12,502.46,0.0,6029.52,2026-11,Estándar
+V-1013,2026-11-19,Estabilizador Solido,Energía,Cotización Web,Cusco,1,90.54,5.0,86.01,2026-11,Estándar
+V-1239,2026-11-20,Switch Gigabit 24 Puertos,Redes,Cotización Web,Cusco,12,671.75,10.0,7254.9,2026-11,Alto
+V-1037,2026-11-28,Tóner Negro Alta Capacidad,Suministros,Presencial,Cusco,4,270.54,5.0,1028.05,2026-11,Estándar
+V-1022,2026-11-29,Cable Utp Cat6 (305M),Redes,Cotización Web,Puno,9,411.13,0.0,3700.17,2026-11,Estándar
+V-1236,2026-11-30,Resma Papel Bond A4,Suministros,Convenio Marco,Arequipa,2,17.87,0.0,35.74,2026-11,Estándar
+V-1157,2026-11-30,Laptop Pro 15,Cómputo,Cotización Web,Puno,5,3300.05,15.0,14025.21,2026-11,Alto
